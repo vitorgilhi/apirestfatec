@@ -1,0 +1,21 @@
+{
+  "name": "apirest",
+  "version": "1.0.0",
+  "description": "api backend para aula",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch ./src/server.js"
+  },
+  "keywords": [
+    "api",
+    "rest",
+    "nodejs"
+  ],
+  "author": "Eu",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mysql2": "^3.20.0"
+  }
+}
